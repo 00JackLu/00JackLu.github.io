@@ -12,9 +12,12 @@ Hi there! I'm Zhaoqi Lu (JackLu), an aspiring researcher passionate about the in
 
 Before that, I was a Research Assistant at the [State Key Laboratory of Internet of Things for Smart City](https://skliotsc.um.edu.mo/people/master-student/) at the University of Macau, under the guidance of Prof. Leong Hou U. My research there focused on Graph Learning and Data Mining, with a specific emphasis on Graph Transformers.
 
+**I welcome collaborations** on AI for bioimage analysis, AI agents for biology, and smart scientific instruments. If you have a question or a project in mind, please [email me](mailto:lu.zhaoqi@connect.polyu.hk).
+
 News
 ------
-- Our paper ["CopilotJ: a conversational multi-agent system for intelligent and efficient bioimage analysis"](https://www.nature.com/articles/s41592-026-03290-9) was published in **Nature Methods**. Code is available on [GitHub](https://github.com/neurogeom/copilotj).
+- At [**AIIPCC 2026**](https://www.aiipcc.org/) (December 11–13, 2026) in Sanya, China, I gave a talk and chaired the session on **Cloud-Edge-End Collaborative Computing and Federated Learning (AIIPCC-CECF ’26)**.
+- Our paper ["CopilotJ: a conversational multi-agent system for intelligent and efficient bioimage analysis"](https://www.nature.com/articles/s41592-026-03290-9) was published in **Nature Methods** on October 28, 2026. Code is available on [GitHub](https://github.com/neurogeom/copilotj).
 - Our paper ["Tokenphormer: Structure-aware Multi-token Graph Transformer for Node Classification"](https://arxiv.org/abs/2412.15302) was accepted by **AAAI 2025**. Many thanks to Prof. Leong Hou U and the other co-authors.
 - Our co-authored paper "MIGNN: Exploiting Metric Isomorphism for Graph Neural Networks" was accepted by **ICONIP 2024**.
 
