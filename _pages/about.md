@@ -36,8 +36,6 @@ Technical Skills
 ------
 I have hands-on experience with the full research process, from idea to experiments to paper. My programming background ranges from Java web development to Python web scraping and deep learning projects. Work as an AI Intern and as a Teaching Assistant has strengthened these skills further.
 
-Others
-------
-- IELTS: 6.5 (6.0)
-- CET-6: 515
-- Hobbies: Guitar, Fitness, Basketball
+A Little More About Me
+----------------------
+I have a soft spot for simple research ideas with a touch of mathematical beauty. Outside the lab, I enjoy playing guitar, working out, and shooting hoops.
